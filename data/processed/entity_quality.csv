@@ -1,0 +1,6 @@
+entity,records,clean_records,quality_score_pct
+Entity North,1215,1127,92.76
+Entity South,1126,1044,92.72
+Entity Central,786,723,91.98
+Entity West,1035,949,91.69
+Entity East,913,697,76.34

@@ -1,0 +1,12 @@
+field,valid_records,quality_score_pct
+policy_id,4925,97.04
+product,4954,97.62
+customer_id,4990,98.33
+channel,5010,98.72
+premium_eur,5033,99.17
+entity,5075,100.0
+end_date,5075,100.0
+start_date,5075,100.0
+coverage_eur,5075,100.0
+status,5075,100.0
+customer_age,5075,100.0

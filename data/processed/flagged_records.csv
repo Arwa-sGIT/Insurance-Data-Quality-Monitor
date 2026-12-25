@@ -1,0 +1,536 @@
+policy_id,entity,product,status,issues
+POL-000019,Entity East,Auto,Active,missing_customer_id
+POL-000028,Entity South,AUTO,Active,inconsistent_product_code
+POL-000034,Entity East,Auto,Expired,end_before_start
+POL-000039,Entity Central,Home,Expired,duplicate_policy_id
+POL-000051,Entity North,Auto,Expired,missing_channel
+POL-000058,Entity East,Auto,Expired,missing_customer_id
+POL-000068,Entity South,Health,Expired,missing_customer_id
+POL-000070,Entity East,Auto,Expired,missing_customer_id
+POL-000102,Entity South,Home,Expired,missing_premium_eur
+POL-000106,Entity South,Auto,Expired,duplicate_policy_id
+POL-000129,Entity Central,Auto,Expired,duplicate_policy_id
+POL-000134,Entity East,Health,Expired,missing_customer_id
+POL-000153,Entity East,Auto ,Active,inconsistent_product_code
+POL-000158,Entity East,Home,Expired,missing_customer_id
+POL-000174,Entity North,Auto ,Expired,inconsistent_product_code
+POL-000178,Entity North,Home,Expired,duplicate_policy_id
+POL-000190,Entity East,Auto,Expired,missing_customer_id
+POL-000191,Entity East,Health,Expired,end_before_start
+POL-000195,Entity Central,AUTO,Active,inconsistent_product_code
+POL-000199,Entity West,Home,Expired,missing_channel
+POL-000222,Entity East,Home,Expired,end_before_start
+POL-000225,Entity East,Home,Expired,missing_premium_eur
+POL-000247,Entity East,auto,Expired,inconsistent_product_code
+POL-000264,Entity Central,Auto ,Active,inconsistent_product_code
+POL-000318,Entity Central,Home,Active,active_but_expired
+POL-000322,Entity East,Home,Expired,impossible_age
+POL-000323,Entity Central,Auto,Expired,duplicate_policy_id
+POL-000324,Entity North,Home,Active,missing_channel
+POL-000366,Entity Central,Auto,Expired,missing_premium_eur
+POL-000401,Entity West,Health,Active,duplicate_policy_id
+POL-000418,Entity Central,Auto ,Expired,inconsistent_product_code
+POL-000422,Entity East,Auto,Active,active_but_expired
+POL-000424,Entity North,Auto,Active,active_but_expired
+POL-000433,Entity West,Auto ,Active,inconsistent_product_code
+POL-000446,Entity South,AUTO,Cancelled,inconsistent_product_code
+POL-000455,Entity Central,Auto,Active,active_but_expired
+POL-000487,Entity Central,Auto,Cancelled,missing_channel
+POL-000493,Entity North,Health,Expired,duplicate_policy_id
+POL-000504,Entity East,Home,Active,missing_premium_eur
+POL-000535,Entity West,auto,Expired,inconsistent_product_code
+POL-000549,Entity West,Home,Active,active_but_expired
+POL-000554,Entity North,AUTO,Expired,inconsistent_product_code
+POL-000567,Entity West,Auto,Expired,duplicate_policy_id
+POL-000589,Entity East,Auto,Active,missing_customer_id
+POL-000607,Entity North,Auto,Expired,missing_customer_id
+POL-000615,Entity East,Home,Expired,missing_customer_id
+POL-000616,Entity North,Auto ,Expired,inconsistent_product_code
+POL-000628,Entity West,Auto,Expired,missing_customer_id
+POL-000636,Entity West,Auto ,Expired,inconsistent_product_code
+POL-000656,Entity North,Auto ,Expired,inconsistent_product_code
+POL-000663,Entity East,Health,Expired,missing_customer_id
+POL-000710,Entity East,Home,Expired,duplicate_policy_id
+POL-000717,Entity West,Home,Expired,missing_channel
+POL-000721,Entity West,Auto,Expired,impossible_age
+POL-000723,Entity North,Auto ,Cancelled,inconsistent_product_code
+POL-000724,Entity Central,Auto,Expired,duplicate_policy_id
+POL-000739,Entity Central,Home,Active,active_but_expired; duplicate_policy_id
+POL-000747,Entity North,Home,Active,active_but_expired
+POL-000754,Entity West,Auto,Active,missing_customer_id
+POL-000756,Entity East,Home,Expired,negative_or_zero_premium
+POL-000758,Entity East,Home,Expired,missing_customer_id
+POL-000765,Entity East,Home,Expired,missing_premium_eur
+POL-000770,Entity West,Home,Expired,duplicate_policy_id
+POL-000778,Entity East,Home,Expired,negative_or_zero_premium
+POL-000799,Entity West,Health,Expired,duplicate_policy_id
+POL-000801,Entity South,Auto ,Expired,inconsistent_product_code
+POL-000802,Entity East,Auto,Expired,impossible_age
+POL-000813,Entity West,Auto,Expired,missing_customer_id
+POL-000817,Entity South,Home,Expired,impossible_age
+POL-000832,Entity South,Auto,Cancelled,duplicate_policy_id
+POL-000842,Entity South,Home,Expired,missing_premium_eur
+POL-000847,Entity Central,Home,Expired,missing_customer_id
+POL-000858,Entity East,Home,Expired,missing_premium_eur
+POL-000881,Entity South,Auto ,Expired,inconsistent_product_code
+POL-000886,Entity North,Auto,Expired,duplicate_policy_id
+POL-000901,Entity West,Auto,Active,active_but_expired
+POL-000908,Entity East,Auto ,Expired,inconsistent_product_code
+POL-000925,Entity East,Auto,Expired,missing_customer_id
+POL-000936,Entity East,Auto,Active,missing_premium_eur
+POL-000947,Entity North,Health,Active,duplicate_policy_id
+POL-000959,Entity West,Home,Active,missing_customer_id
+POL-000970,Entity West,auto,Expired,inconsistent_product_code
+POL-001025,Entity West,AUTO,Active,inconsistent_product_code
+POL-001036,Entity Central,Health,Active,active_but_expired
+POL-001042,Entity North,auto,Active,inconsistent_product_code
+POL-001043,Entity West,Home,Expired,duplicate_policy_id
+POL-001058,Entity East,Auto,Expired,missing_channel
+POL-001061,Entity East,Auto,Expired,negative_or_zero_premium
+POL-001062,Entity South,Home,Cancelled,duplicate_policy_id
+POL-001085,Entity North,Auto ,Expired,inconsistent_product_code
+POL-001098,Entity East,Home,Expired,missing_channel
+POL-001099,Entity East,Auto,Expired,missing_customer_id
+POL-001145,Entity East,Auto,Expired,missing_channel
+POL-001186,Entity West,AUTO,Expired,inconsistent_product_code
+POL-001197,Entity West,Auto ,Expired,inconsistent_product_code
+POL-001202,Entity East,Auto,Expired,duplicate_policy_id
+POL-001206,Entity West,Auto,Active,duplicate_policy_id
+POL-001212,Entity West,Home,Active,active_but_expired
+POL-001227,Entity East,AUTO,Expired,inconsistent_product_code
+POL-001229,Entity South,Home,Active,active_but_expired
+POL-001232,Entity East,Health,Active,active_but_expired
+POL-001242,Entity North,AUTO,Expired,inconsistent_product_code
+POL-001256,Entity Central,Auto,Expired,duplicate_policy_id
+POL-001275,Entity North,Auto,Active,active_but_expired
+POL-001276,Entity West,Auto,Expired,impossible_age
+POL-001278,Entity West,AUTO,Expired,inconsistent_product_code
+POL-001291,Entity West,Health,Expired,end_before_start
+POL-001317,Entity East,Auto,Active,active_but_expired
+POL-001318,Entity West,Auto,Expired,missing_channel
+POL-001320,Entity East,Auto,Expired,missing_customer_id
+POL-001360,Entity East,Auto,Expired,missing_customer_id
+POL-001365,Entity Central,Home,Active,active_but_expired
+POL-001369,Entity East,Home,Active,missing_channel
+POL-001372,Entity North,AUTO,Expired,inconsistent_product_code
+POL-001375,Entity South,Auto,Active,missing_customer_id
+POL-001380,Entity East,Auto,Expired,missing_channel
+POL-001394,Entity North,Auto,Cancelled,duplicate_policy_id
+POL-001399,Entity East,Auto,Expired,missing_customer_id
+POL-001404,Entity East,Auto ,Expired,inconsistent_product_code
+POL-001408,Entity North,auto,Active,inconsistent_product_code
+POL-001428,Entity South,auto,Active,inconsistent_product_code
+POL-001435,Entity East,Home,Expired,missing_channel
+POL-001441,Entity East,Auto,Expired,missing_premium_eur; impossible_age
+POL-001445,Entity North,Auto ,Expired,inconsistent_product_code
+POL-001448,Entity East,Auto,Active,missing_channel
+POL-001453,Entity East,Auto,Expired,missing_channel
+POL-001460,Entity West,Auto ,Expired,inconsistent_product_code
+POL-001471,Entity South,Auto,Active,duplicate_policy_id
+POL-001508,Entity North,Auto,Expired,missing_channel
+POL-001527,Entity South,Auto,Expired,duplicate_policy_id
+POL-001529,Entity East,Home,Expired,missing_premium_eur
+POL-001538,Entity East,Auto,Expired,negative_or_zero_premium
+POL-001550,Entity South,Home,Expired,duplicate_policy_id
+POL-001567,Entity East,Home,Active,missing_customer_id
+POL-001571,Entity West,Health,Expired,duplicate_policy_id
+POL-001589,Entity Central,Auto ,Active,inconsistent_product_code
+POL-001592,Entity West,Auto,Cancelled,missing_customer_id
+POL-001609,Entity North,Auto ,Expired,inconsistent_product_code
+POL-001636,Entity South,Home,Expired,end_before_start
+POL-001644,Entity South,Home,Active,active_but_expired
+POL-001675,Entity West,AUTO,Expired,inconsistent_product_code
+POL-001677,Entity South,auto,Expired,inconsistent_product_code
+POL-001708,Entity East,Auto,Active,negative_or_zero_premium
+POL-001718,Entity Central,Home,Active,active_but_expired
+POL-001725,Entity South,Auto ,Expired,inconsistent_product_code
+POL-001726,Entity South,auto,Expired,inconsistent_product_code
+POL-001732,Entity East,Auto,Active,end_before_start; active_but_expired
+POL-001773,Entity East,Auto,Expired,missing_customer_id
+POL-001783,Entity East,Home,Expired,missing_premium_eur
+POL-001790,Entity Central,Auto ,Expired,inconsistent_product_code
+POL-001794,Entity East,Auto,Expired,missing_channel
+POL-001807,Entity East,Home,Expired,missing_channel
+POL-001813,Entity South,Health,Expired,duplicate_policy_id
+POL-001815,Entity East,Home,Active,missing_premium_eur
+POL-001825,Entity East,Home,Expired,missing_channel
+POL-001826,Entity East,Auto,Active,missing_channel
+POL-001831,Entity East,AUTO,Expired,missing_customer_id; inconsistent_product_code
+POL-001850,Entity Central,Auto,Expired,missing_channel
+POL-001867,Entity East,auto,Expired,negative_or_zero_premium; inconsistent_product_code
+POL-001870,Entity East,Auto,Expired,missing_channel
+POL-001891,Entity East,Home,Expired,missing_customer_id
+POL-001900,Entity Central,Health,Cancelled,duplicate_policy_id
+POL-001904,Entity South,AUTO,Expired,inconsistent_product_code
+POL-001905,Entity East,Auto,Expired,missing_customer_id
+POL-001924,Entity East,Home,Expired,duplicate_policy_id
+POL-001938,Entity East,Health,Cancelled,negative_or_zero_premium
+POL-001957,Entity South,Home,Active,active_but_expired
+POL-001963,Entity East,Home,Expired,missing_customer_id
+POL-001964,Entity South,Auto ,Active,inconsistent_product_code
+POL-001969,Entity East,Home,Active,impossible_age
+POL-001972,Entity South,Auto,Active,end_before_start; active_but_expired
+POL-001976,Entity North,Auto,Expired,missing_customer_id; end_before_start
+POL-001994,Entity East,auto,Expired,inconsistent_product_code
+POL-001997,Entity West,AUTO,Expired,missing_premium_eur; inconsistent_product_code
+POL-002003,Entity East,Auto,Expired,missing_customer_id
+POL-002014,Entity West,auto,Active,inconsistent_product_code
+POL-002022,Entity Central,Auto,Expired,duplicate_policy_id
+POL-002023,Entity South,auto,Expired,inconsistent_product_code
+POL-002029,Entity East,Auto,Expired,missing_customer_id
+POL-002036,Entity East,Health,Active,missing_customer_id
+POL-002038,Entity West,Home,Expired,duplicate_policy_id
+POL-002056,Entity South,Home,Expired,duplicate_policy_id
+POL-002059,Entity East,Auto,Cancelled,negative_or_zero_premium
+POL-002060,Entity South,Home,Expired,missing_customer_id
+POL-002071,Entity West,Home,Expired,duplicate_policy_id
+POL-002074,Entity East,Auto ,Expired,inconsistent_product_code
+POL-002086,Entity West,Home,Expired,duplicate_policy_id
+POL-002097,Entity East,Auto,Active,duplicate_policy_id
+POL-002101,Entity South,AUTO,Active,inconsistent_product_code
+POL-002102,Entity South,auto,Expired,inconsistent_product_code
+POL-002132,Entity West,Auto,Active,missing_channel
+POL-002145,Entity Central,auto,Expired,inconsistent_product_code
+POL-002158,Entity Central,Home,Active,active_but_expired
+POL-002171,Entity East,Home,Expired,missing_customer_id
+POL-002210,Entity East,Auto,Expired,missing_customer_id
+POL-002211,Entity East,Home,Expired,duplicate_policy_id
+POL-002223,Entity East,Home,Expired,missing_customer_id
+POL-002227,Entity North,Auto ,Active,inconsistent_product_code
+POL-002235,Entity East,Health,Expired,impossible_age
+POL-002238,Entity East,Auto,Expired,impossible_age
+POL-002267,Entity South,Home,Expired,duplicate_policy_id
+POL-002268,Entity East,Auto,Active,active_but_expired
+POL-002286,Entity Central,Auto,Active,duplicate_policy_id
+POL-002305,Entity East,Home,Active,missing_customer_id
+POL-002344,Entity North,Health,Expired,impossible_age
+POL-002346,Entity East,Auto,Expired,missing_channel
+POL-002375,Entity East,Auto,Expired,missing_customer_id; missing_premium_eur
+POL-002377,Entity North,Auto,Active,duplicate_policy_id
+POL-002383,Entity Central,Home,Active,missing_channel
+POL-002387,Entity East,Auto,Active,end_before_start; active_but_expired
+POL-002392,Entity North,Home,Expired,duplicate_policy_id
+POL-002394,Entity West,AUTO,Expired,inconsistent_product_code
+POL-002405,Entity East,Health,Expired,missing_customer_id
+POL-002414,Entity East,Health,Expired,missing_channel
+POL-002450,Entity East,auto,Expired,missing_channel; inconsistent_product_code
+POL-002454,Entity East,Home,Expired,end_before_start
+POL-002479,Entity South,Health,Expired,missing_customer_id
+POL-002488,Entity North,Auto,Active,active_but_expired
+POL-002494,Entity North,Health,Expired,missing_channel
+POL-002501,Entity East,Home,Expired,impossible_age
+POL-002502,Entity West,Auto ,Expired,missing_customer_id; inconsistent_product_code
+POL-002509,Entity East,Health,Expired,missing_channel
+POL-002516,Entity East,Home,Active,duplicate_policy_id
+POL-002535,Entity South,Auto,Expired,end_before_start
+POL-002545,Entity East,Auto,Expired,negative_or_zero_premium
+POL-002576,Entity Central,Auto,Active,active_but_expired; duplicate_policy_id
+POL-002589,Entity East,Home,Active,missing_channel
+POL-002604,Entity East,AUTO,Expired,inconsistent_product_code
+POL-002626,Entity North,Home,Expired,end_before_start
+POL-002631,Entity East,Auto,Active,end_before_start; active_but_expired
+POL-002634,Entity East,Auto,Expired,missing_channel
+POL-002635,Entity North,Auto,Active,active_but_expired
+POL-002645,Entity West,auto,Expired,inconsistent_product_code
+POL-002647,Entity North,AUTO,Expired,inconsistent_product_code
+POL-002653,Entity East,Auto,Active,missing_customer_id
+POL-002660,Entity East,Auto,Active,active_but_expired
+POL-002668,Entity South,Home,Active,missing_channel
+POL-002696,Entity East,Health,Expired,missing_premium_eur; end_before_start; duplicate_policy_id
+POL-002700,Entity East,Home,Expired,negative_or_zero_premium
+POL-002702,Entity East,Home,Expired,missing_customer_id
+POL-002703,Entity East,Home,Expired,impossible_age
+POL-002716,Entity North,Auto,Expired,duplicate_policy_id
+POL-002723,Entity North,AUTO,Expired,inconsistent_product_code
+POL-002746,Entity East,Auto,Active,active_but_expired
+POL-002747,Entity East,Health,Expired,missing_customer_id
+POL-002752,Entity South,Auto ,Expired,inconsistent_product_code
+POL-002765,Entity East,Home,Expired,missing_channel
+POL-002772,Entity North,auto,Cancelled,inconsistent_product_code
+POL-002776,Entity South,Auto ,Expired,inconsistent_product_code
+POL-002781,Entity West,Auto,Expired,duplicate_policy_id
+POL-002788,Entity Central,Home,Expired,missing_premium_eur
+POL-002806,Entity West,auto,Active,inconsistent_product_code
+POL-002813,Entity West,Auto ,Expired,inconsistent_product_code
+POL-002814,Entity South,Auto,Active,missing_customer_id
+POL-002816,Entity South,Auto,Expired,duplicate_policy_id
+POL-002834,Entity West,Auto,Expired,duplicate_policy_id
+POL-002835,Entity East,AUTO,Expired,missing_customer_id; inconsistent_product_code
+POL-002854,Entity East,Auto,Expired,end_before_start
+POL-002859,Entity Central,Home,Expired,missing_channel
+POL-002861,Entity East,Home,Expired,duplicate_policy_id
+POL-002875,Entity East,Auto ,Expired,inconsistent_product_code
+POL-002885,Entity North,Health,Expired,duplicate_policy_id
+POL-002891,Entity East,Home,Expired,missing_channel
+POL-002935,Entity East,Health,Expired,negative_or_zero_premium
+POL-002940,Entity East,Auto,Expired,missing_customer_id
+POL-002952,Entity East,AUTO,Expired,inconsistent_product_code
+POL-002991,Entity East,Home,Expired,missing_customer_id
+POL-002998,Entity East,Auto,Expired,negative_or_zero_premium
+POL-003001,Entity East,Auto,Expired,missing_premium_eur
+POL-003002,Entity Central,Home,Active,active_but_expired
+POL-003009,Entity Central,Home,Expired,missing_customer_id
+POL-003026,Entity East,Auto,Expired,impossible_age
+POL-003032,Entity South,auto,Cancelled,inconsistent_product_code
+POL-003039,Entity North,auto,Expired,inconsistent_product_code
+POL-003049,Entity East,Health,Expired,impossible_age
+POL-003059,Entity West,Auto ,Expired,inconsistent_product_code
+POL-003061,Entity West,Auto,Expired,duplicate_policy_id
+POL-003074,Entity South,AUTO,Expired,inconsistent_product_code
+POL-003084,Entity East,Home,Cancelled,missing_premium_eur
+POL-003087,Entity Central,Auto ,Expired,inconsistent_product_code
+POL-003122,Entity East,Home,Active,missing_customer_id
+POL-003150,Entity North,auto,Expired,inconsistent_product_code
+POL-003155,Entity East,Health,Expired,missing_channel
+POL-003193,Entity North,Auto ,Expired,inconsistent_product_code
+POL-003195,Entity Central,AUTO,Expired,inconsistent_product_code
+POL-003196,Entity East,Home,Expired,duplicate_policy_id
+POL-003209,Entity East,Home,Expired,missing_premium_eur
+POL-003210,Entity Central,Health,Expired,duplicate_policy_id
+POL-003218,Entity East,Home,Expired,missing_premium_eur; duplicate_policy_id
+POL-003236,Entity North,AUTO,Expired,inconsistent_product_code
+POL-003237,Entity Central,Auto,Expired,missing_channel
+POL-003248,Entity North,AUTO,Expired,inconsistent_product_code
+POL-003257,Entity West,Home,Cancelled,duplicate_policy_id
+POL-003260,Entity East,Health,Expired,missing_channel
+POL-003284,Entity East,auto,Expired,inconsistent_product_code
+POL-003293,Entity South,Home,Expired,duplicate_policy_id
+POL-003294,Entity North,Auto ,Active,inconsistent_product_code; active_but_expired
+POL-003313,Entity North,Auto,Active,duplicate_policy_id
+POL-003329,Entity West,Auto,Expired,missing_premium_eur
+POL-003345,Entity West,auto,Cancelled,inconsistent_product_code
+POL-003358,Entity North,auto,Active,inconsistent_product_code
+POL-003360,Entity North,Auto ,Expired,inconsistent_product_code
+POL-003363,Entity East,Auto ,Expired,inconsistent_product_code
+POL-003368,Entity West,Auto ,Expired,inconsistent_product_code
+POL-003375,Entity East,Health,Expired,duplicate_policy_id
+POL-003383,Entity North,auto,Active,inconsistent_product_code
+POL-003390,Entity East,Health,Expired,missing_channel
+POL-003397,Entity East,Auto,Cancelled,missing_channel
+POL-003412,Entity East,Auto,Active,missing_channel; end_before_start; active_but_expired
+POL-003426,Entity East,AUTO,Active,inconsistent_product_code
+POL-003429,Entity Central,AUTO,Expired,inconsistent_product_code
+POL-003451,Entity Central,Auto,Expired,missing_customer_id
+POL-003453,Entity North,Auto,Expired,missing_premium_eur
+POL-003466,Entity East,Auto,Expired,impossible_age
+POL-003483,Entity West,AUTO,Expired,inconsistent_product_code
+POL-003486,Entity West,Health,Expired,impossible_age
+POL-003512,Entity East,Auto,Expired,missing_premium_eur; missing_channel
+POL-003521,Entity East,Home,Active,missing_customer_id
+POL-003524,Entity South,Auto,Active,active_but_expired
+POL-003529,Entity West,Home,Active,active_but_expired
+POL-003578,Entity South,Health,Active,duplicate_policy_id
+POL-003579,Entity East,Health,Active,missing_premium_eur
+POL-003614,Entity North,Home,Active,active_but_expired
+POL-003636,Entity East,Auto,Expired,impossible_age
+POL-003644,Entity South,Auto,Expired,duplicate_policy_id
+POL-003649,Entity East,Auto,Active,missing_customer_id
+POL-003658,Entity East,Home,Active,missing_channel
+POL-003685,Entity South,Auto ,Active,inconsistent_product_code
+POL-003689,Entity North,AUTO,Active,inconsistent_product_code
+POL-003695,Entity West,auto,Expired,inconsistent_product_code
+POL-003697,Entity North,Auto,Active,active_but_expired
+POL-003701,Entity South,Health,Active,active_but_expired
+POL-003734,Entity East,Home,Active,missing_channel
+POL-003750,Entity East,Home,Active,missing_channel
+POL-003770,Entity North,Auto,Expired,missing_customer_id
+POL-003773,Entity West,Home,Expired,missing_customer_id
+POL-003783,Entity Central,Home,Cancelled,duplicate_policy_id
+POL-003789,Entity South,Auto ,Active,inconsistent_product_code
+POL-003798,Entity East,Auto,Expired,missing_channel
+POL-003799,Entity North,AUTO,Expired,inconsistent_product_code
+POL-003814,Entity Central,Home,Expired,duplicate_policy_id
+POL-003846,Entity East,Auto,Expired,missing_customer_id
+POL-003850,Entity Central,Auto ,Expired,inconsistent_product_code
+POL-003858,Entity Central,Auto ,Expired,inconsistent_product_code
+POL-003871,Entity East,Auto,Expired,impossible_age
+POL-003875,Entity North,Home,Expired,duplicate_policy_id
+POL-003883,Entity East,Home,Expired,missing_channel
+POL-003885,Entity East,Home,Expired,missing_customer_id
+POL-003888,Entity East,Health,Expired,missing_channel
+POL-003901,Entity North,Auto ,Expired,inconsistent_product_code
+POL-003905,Entity Central,auto,Active,inconsistent_product_code
+POL-003908,Entity West,Auto ,Active,inconsistent_product_code
+POL-003923,Entity North,Auto,Expired,missing_channel
+POL-003936,Entity Central,Auto ,Active,inconsistent_product_code
+POL-003941,Entity North,Home,Expired,missing_premium_eur
+POL-003946,Entity West,Home,Expired,duplicate_policy_id
+POL-003955,Entity East,Health,Active,active_but_expired
+POL-003966,Entity North,Health,Active,duplicate_policy_id
+POL-003967,Entity East,Auto,Expired,missing_premium_eur
+POL-003971,Entity Central,Health,Expired,missing_customer_id
+POL-003977,Entity North,Auto,Expired,duplicate_policy_id
+POL-003982,Entity East,Auto,Expired,missing_premium_eur
+POL-003985,Entity East,Health,Active,missing_premium_eur
+POL-004003,Entity East,Home,Expired,negative_or_zero_premium
+POL-004038,Entity East,Auto,Expired,missing_premium_eur
+POL-004044,Entity East,Health,Expired,missing_premium_eur; missing_channel
+POL-004049,Entity Central,Auto,Expired,missing_premium_eur
+POL-004054,Entity West,Health,Active,active_but_expired
+POL-004057,Entity East,Home,Active,duplicate_policy_id
+POL-004066,Entity East,Home,Expired,missing_customer_id
+POL-004073,Entity West,Home,Active,impossible_age
+POL-004108,Entity South,Auto ,Active,inconsistent_product_code
+POL-004110,Entity South,Home,Expired,missing_customer_id
+POL-004114,Entity East,Auto,Active,missing_customer_id
+POL-004127,Entity South,Auto,Expired,duplicate_policy_id
+POL-004137,Entity East,Home,Cancelled,missing_customer_id
+POL-004138,Entity East,Health,Expired,missing_channel
+POL-004167,Entity East,Home,Expired,missing_customer_id
+POL-004207,Entity East,Home,Active,missing_premium_eur
+POL-004211,Entity Central,Home,Active,active_but_expired
+POL-004222,Entity South,Auto,Expired,missing_channel
+POL-004228,Entity West,AUTO,Cancelled,inconsistent_product_code
+POL-004236,Entity South,auto,Expired,inconsistent_product_code
+POL-004247,Entity East,Home,Expired,end_before_start
+POL-004254,Entity West,Auto,Active,active_but_expired
+POL-004260,Entity South,Health,Expired,duplicate_policy_id
+POL-004266,Entity West,Home,Active,missing_customer_id; impossible_age
+POL-004280,Entity Central,Auto,Active,missing_channel
+POL-004285,Entity East,Home,Cancelled,missing_premium_eur
+POL-004289,Entity South,AUTO,Expired,inconsistent_product_code
+POL-004304,Entity East,Auto,Expired,negative_or_zero_premium; impossible_age
+POL-004310,Entity West,Auto,Active,active_but_expired
+POL-004326,Entity East,Home,Expired,negative_or_zero_premium
+POL-004330,Entity East,Auto,Active,end_before_start; active_but_expired
+POL-004331,Entity East,Auto,Expired,missing_premium_eur
+POL-004342,Entity North,Auto,Expired,impossible_age
+POL-004346,Entity East,Auto,Expired,missing_customer_id
+POL-004351,Entity West,AUTO,Expired,inconsistent_product_code
+POL-004363,Entity East,Health,Expired,missing_customer_id
+POL-004372,Entity North,AUTO,Expired,missing_customer_id; inconsistent_product_code
+POL-004375,Entity East,Auto,Expired,missing_premium_eur
+POL-004383,Entity East,Home,Expired,missing_customer_id
+POL-004402,Entity West,auto,Expired,inconsistent_product_code
+POL-004416,Entity East,Home,Cancelled,missing_channel
+POL-004426,Entity West,Auto ,Active,inconsistent_product_code
+POL-004433,Entity East,Health,Active,end_before_start; active_but_expired
+POL-004446,Entity South,Auto ,Expired,inconsistent_product_code
+POL-004450,Entity South,Home,Active,duplicate_policy_id
+POL-004456,Entity North,Auto ,Expired,inconsistent_product_code
+POL-004471,Entity West,AUTO,Expired,inconsistent_product_code
+POL-004481,Entity Central,Home,Expired,missing_customer_id
+POL-004494,Entity East,Health,Expired,missing_channel
+POL-004524,Entity East,Health,Active,missing_channel
+POL-004530,Entity South,Auto ,Expired,inconsistent_product_code
+POL-004545,Entity East,Auto,Cancelled,missing_customer_id
+POL-004557,Entity South,Auto,Expired,missing_channel
+POL-004558,Entity East,Health,Active,missing_customer_id
+POL-004563,Entity North,Health,Active,active_but_expired
+POL-004588,Entity East,Auto,Expired,missing_customer_id; negative_or_zero_premium
+POL-004595,Entity East,Auto,Expired,missing_channel
+POL-004598,Entity South,AUTO,Expired,inconsistent_product_code
+POL-004600,Entity East,Home,Expired,missing_customer_id
+POL-004607,Entity East,Auto,Expired,missing_customer_id; negative_or_zero_premium
+POL-004613,Entity East,Auto,Expired,missing_customer_id; missing_premium_eur
+POL-004668,Entity Central,Health,Expired,missing_channel
+POL-004674,Entity East,Home,Active,missing_channel
+POL-004694,Entity North,Auto,Active,missing_customer_id
+POL-004715,Entity North,Home,Expired,missing_customer_id
+POL-004725,Entity East,Auto,Expired,end_before_start
+POL-004732,Entity South,auto,Expired,inconsistent_product_code
+POL-004736,Entity East,Auto,Expired,missing_channel
+POL-004738,Entity North,Home,Expired,missing_premium_eur
+POL-004743,Entity East,Home,Expired,missing_customer_id
+POL-004758,Entity East,Health,Expired,missing_customer_id
+POL-004791,Entity North,Home,Expired,missing_channel
+POL-004799,Entity North,Health,Active,active_but_expired
+POL-004802,Entity East,Home,Expired,missing_channel
+POL-004804,Entity West,AUTO,Expired,inconsistent_product_code
+POL-004823,Entity East,Auto,Active,missing_customer_id
+POL-004836,Entity North,auto,Expired,inconsistent_product_code
+POL-004838,Entity East,Auto,Expired,end_before_start
+POL-004846,Entity East,Auto,Cancelled,missing_channel
+POL-004858,Entity East,Auto,Expired,missing_premium_eur
+POL-004860,Entity East,Home,Expired,missing_customer_id
+POL-004861,Entity North,AUTO,Expired,inconsistent_product_code
+POL-004862,Entity East,Home,Active,end_before_start; active_but_expired
+POL-004895,Entity East,Auto,Expired,negative_or_zero_premium; duplicate_policy_id
+POL-004898,Entity West,Auto ,Expired,inconsistent_product_code
+POL-004901,Entity North,Health,Expired,duplicate_policy_id
+POL-004907,Entity East,Home,Expired,missing_premium_eur; missing_channel
+POL-004910,Entity Central,Home,Active,active_but_expired
+POL-004912,Entity East,AUTO,Expired,inconsistent_product_code
+POL-004930,Entity East,Auto,Expired,missing_customer_id
+POL-004940,Entity West,Auto,Expired,duplicate_policy_id
+POL-004944,Entity East,Auto,Active,missing_premium_eur
+POL-004945,Entity South,Home,Expired,duplicate_policy_id
+POL-004949,Entity East,Health,Expired,missing_channel
+POL-004963,Entity North,Auto ,Active,inconsistent_product_code; duplicate_policy_id
+POL-004984,Entity East,Home,Expired,missing_customer_id
+POL-004997,Entity South,Home,Expired,duplicate_policy_id
+POL-002377,Entity North,Auto,Active,duplicate_policy_id
+POL-004997,Entity South,Home,Expired,duplicate_policy_id
+POL-002696,Entity East,Health,Expired,missing_premium_eur; end_before_start; duplicate_policy_id
+POL-001550,Entity South,Home,Expired,duplicate_policy_id
+POL-000770,Entity West,Home,Expired,duplicate_policy_id
+POL-003966,Entity North,Health,Active,duplicate_policy_id
+POL-002816,Entity South,Auto,Expired,duplicate_policy_id
+POL-003977,Entity North,Auto,Expired,duplicate_policy_id
+POL-003257,Entity West,Home,Cancelled,duplicate_policy_id
+POL-003946,Entity West,Home,Expired,duplicate_policy_id
+POL-004901,Entity North,Health,Expired,duplicate_policy_id
+POL-001206,Entity West,Auto,Active,duplicate_policy_id
+POL-000129,Entity Central,Auto,Expired,duplicate_policy_id
+POL-001924,Entity East,Home,Expired,duplicate_policy_id
+POL-003375,Entity East,Health,Expired,duplicate_policy_id
+POL-000832,Entity South,Auto,Cancelled,duplicate_policy_id
+POL-002392,Entity North,Home,Expired,duplicate_policy_id
+POL-001527,Entity South,Auto,Expired,duplicate_policy_id
+POL-000178,Entity North,Home,Expired,duplicate_policy_id
+POL-002781,Entity West,Auto,Expired,duplicate_policy_id
+POL-003644,Entity South,Auto,Expired,duplicate_policy_id
+POL-002286,Entity Central,Auto,Active,duplicate_policy_id
+POL-004450,Entity South,Home,Active,duplicate_policy_id
+POL-004945,Entity South,Home,Expired,duplicate_policy_id
+POL-002576,Entity Central,Auto,Active,active_but_expired; duplicate_policy_id
+POL-002022,Entity Central,Auto,Expired,duplicate_policy_id
+POL-002716,Entity North,Auto,Expired,duplicate_policy_id
+POL-001813,Entity South,Health,Expired,duplicate_policy_id
+POL-002086,Entity West,Home,Expired,duplicate_policy_id
+POL-000106,Entity South,Auto,Expired,duplicate_policy_id
+POL-003061,Entity West,Auto,Expired,duplicate_policy_id
+POL-000493,Entity North,Health,Expired,duplicate_policy_id
+POL-003313,Entity North,Auto,Active,duplicate_policy_id
+POL-000323,Entity Central,Auto,Expired,duplicate_policy_id
+POL-002834,Entity West,Auto,Expired,duplicate_policy_id
+POL-002885,Entity North,Health,Expired,duplicate_policy_id
+POL-001202,Entity East,Auto,Expired,duplicate_policy_id
+POL-002097,Entity East,Auto,Active,duplicate_policy_id
+POL-002861,Entity East,Home,Expired,duplicate_policy_id
+POL-002038,Entity West,Home,Expired,duplicate_policy_id
+POL-004127,Entity South,Auto,Expired,duplicate_policy_id
+POL-002056,Entity South,Home,Expired,duplicate_policy_id
+POL-002267,Entity South,Home,Expired,duplicate_policy_id
+POL-004260,Entity South,Health,Expired,duplicate_policy_id
+POL-004057,Entity East,Home,Active,duplicate_policy_id
+POL-002071,Entity West,Home,Expired,duplicate_policy_id
+POL-000567,Entity West,Auto,Expired,duplicate_policy_id
+POL-002516,Entity East,Home,Active,duplicate_policy_id
+POL-004895,Entity East,Auto,Expired,negative_or_zero_premium; duplicate_policy_id
+POL-003210,Entity Central,Health,Expired,duplicate_policy_id
+POL-003218,Entity East,Home,Expired,missing_premium_eur; duplicate_policy_id
+POL-000739,Entity Central,Home,Active,active_but_expired; duplicate_policy_id
+POL-003196,Entity East,Home,Expired,duplicate_policy_id
+POL-003783,Entity Central,Home,Cancelled,duplicate_policy_id
+POL-000886,Entity North,Auto,Expired,duplicate_policy_id
+POL-000401,Entity West,Health,Active,duplicate_policy_id
+POL-000947,Entity North,Health,Active,duplicate_policy_id
+POL-002211,Entity East,Home,Expired,duplicate_policy_id
+POL-003578,Entity South,Health,Active,duplicate_policy_id
+POL-000724,Entity Central,Auto,Expired,duplicate_policy_id
+POL-001471,Entity South,Auto,Active,duplicate_policy_id
+POL-001571,Entity West,Health,Expired,duplicate_policy_id
+POL-000799,Entity West,Health,Expired,duplicate_policy_id
+POL-000039,Entity Central,Home,Expired,duplicate_policy_id
+POL-004940,Entity West,Auto,Expired,duplicate_policy_id
+POL-001900,Entity Central,Health,Cancelled,duplicate_policy_id
+POL-001256,Entity Central,Auto,Expired,duplicate_policy_id
+POL-004963,Entity North,Auto ,Active,inconsistent_product_code; duplicate_policy_id
+POL-001394,Entity North,Auto,Cancelled,duplicate_policy_id
+POL-003875,Entity North,Home,Expired,duplicate_policy_id
+POL-003293,Entity South,Home,Expired,duplicate_policy_id
+POL-003814,Entity Central,Home,Expired,duplicate_policy_id
+POL-001043,Entity West,Home,Expired,duplicate_policy_id
+POL-000710,Entity East,Home,Expired,duplicate_policy_id
+POL-001062,Entity South,Home,Cancelled,duplicate_policy_id

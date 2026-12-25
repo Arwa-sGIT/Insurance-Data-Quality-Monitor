@@ -1,0 +1,37 @@
+{
+  "records_checked": 5075,
+  "entities": 5,
+  "rows_passing_all_checks_pct": 89.46,
+  "duplicate_rate_pct": 1.48,
+  "entity_quality_score_pct": {
+    "Entity North": 92.76,
+    "Entity South": 92.72,
+    "Entity Central": 91.98,
+    "Entity West": 91.69,
+    "Entity East": 76.34
+  },
+  "worst_field": "policy_id",
+  "worst_field_score_pct": 97.04,
+  "injected_ground_truth": {
+    "missing_customer_id": 85,
+    "missing_channel": 65,
+    "missing_premium_eur": 40,
+    "negative_premium": 18,
+    "impossible_age": 22,
+    "end_before_start": 22,
+    "inconsistent_product_code": 120,
+    "active_but_expired": 40,
+    "duplicate_rows": 75
+  },
+  "detected": {
+    "missing_customer_id": 85,
+    "missing_premium_eur": 42,
+    "missing_channel": 65,
+    "negative_or_zero_premium": 19,
+    "impossible_age": 22,
+    "end_before_start": 23,
+    "inconsistent_product_code": 121,
+    "active_but_expired": 50,
+    "duplicate_policy_id": 150
+  }
+}
